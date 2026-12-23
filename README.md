@@ -26,6 +26,10 @@ Nearly three years in security operations. I have monitored more than 12 enterpr
 
 Outside work I build small open source tools and I am focused on **AI, LLM, agent and MCP security**.
 
+### Live project
+
+**[Intel to Hunt](https://areeebs.github.io/intel-to-hunt/)** is an open threat intelligence platform I built. It pulls public feeds every three hours, scores and ages indicators, maps threat actors to ATT&CK, and gives starter hunts in Sentinel KQL and Google SecOps YARA-L. [Source code](https://github.com/areeebs/intel-to-hunt).
+
 ### Open source projects
 
 **Agent and MCP security**
