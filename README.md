@@ -50,6 +50,11 @@ Outside work I build small open source tools and I am focused on **AI, LLM, agen
 
 Everything is built to be easy to try, with clear limits and safe use notes.
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=areeebs&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=areeebs&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="150">
+</p>
+
 ### Currently learning
 
 AI and LLM security · Agents and MCP · RAG security · Detection engineering at scale
