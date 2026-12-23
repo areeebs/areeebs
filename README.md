@@ -1,30 +1,61 @@
-<h1 align="center">Hi, I'm Ahmed Areeb 👋</h1>
-<p align="center">Learning by building practical tools for cloud, DevOps, AI, and security.</p>
+<h1 align="center">Ahmed Areeb</h1>
+<p align="center"><b>Senior Cybersecurity Engineer · Dubai</b><br>
+SOC investigations · Threat hunting · Detection engineering · AI and agent security</p>
 
 <p align="center">
-  <a href="https://github.com/areeebs?tab=repositories">Repositories</a> ·
+  <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Sentinel">
+  <img src="https://img.shields.io/badge/Google_SecOps-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google SecOps">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SC--200-0078D4?style=flat-square" alt="SC-200">
+  <img src="https://img.shields.io/badge/SC--500-0078D4?style=flat-square" alt="SC-500">
+  <img src="https://img.shields.io/badge/CEH-C8102E?style=flat-square" alt="CEH">
+  <img src="https://img.shields.io/badge/CTIA-444?style=flat-square" alt="CTIA">
+  <img src="https://img.shields.io/badge/PSOE-444?style=flat-square" alt="PSOE">
+  <img src="https://img.shields.io/badge/Google_SecOps-4285F4?style=flat-square" alt="Google SecOps certified">
 </p>
 
 ---
 
-### What I'm working on
+### About me
 
-I learn by making small, usable projects, trying them locally, and writing down how they work. I’m growing my skills in containers, cloud tooling, automation, and security operations.
+Nearly three years in security operations. I have monitored more than 12 enterprise clients, acted as named security advisor on 3+ key accounts, and been recognised as a Practice Champion. My day job is investigations, threat intelligence, hunting, detection engineering, and automation with playbooks.
 
-### Featured projects
+Outside work I build small open source tools and I am focused on **AI, LLM, agent and MCP security**.
 
-I build open-source tools for SOC triage, cloud security, and AI security. Recent projects include [SOC IOC Workbench](https://github.com/areeebs/soc-ioc-workbench), [HIBP Domain Exposure Audit](https://github.com/areeebs/hibp-domain-exposure-audit), [CloudTrail Change Hunter](https://github.com/areeebs/cloudtrail-change-hunter), and AI-agent security tools such as [Agent Authority Analyzer](https://github.com/areeebs/agent-authority-analyzer) and [MCP Boundary Audit](https://github.com/areeebs/mcp-boundary-audit).
+### Open source projects
 
-### How I like to build
+**Agent and MCP security**
 
-- Keep tools practical and easy to try.
-- Explain setup, limitations, and safe use.
-- Test changes and improve projects as I learn.
+| Project | What it does |
+| --- | --- |
+| [agent-fence](https://github.com/areeebs/agent-fence) | Allow, deny or confirm gate with an audit trail for agent shell commands |
+| [mcp-boundary-audit](https://github.com/areeebs/mcp-boundary-audit) | Audit MCP tool catalogs and call traces for missing trust and authorization evidence |
+| [agent-authority-analyzer](https://github.com/areeebs/agent-authority-analyzer) | Flag delegated tool scopes that exceed an agent's declared authority |
+| [agent-soc-detections](https://github.com/areeebs/agent-soc-detections) | Detection and replay pack for AI agent and MCP activity |
+| [injection-atlas](https://github.com/areeebs/injection-atlas) | Catalog of prompt injection and skill poisoning techniques |
 
-### Current learning path
+**SOC and detection**
 
-Docker and Compose · Cloud fundamentals · Python tooling · SOC workflows · Detection engineering
+| Project | What it does |
+| --- | --- |
+| [soc-ioc-workbench](https://github.com/areeebs/soc-ioc-workbench) | Offline IOC normalization with explicit enrichment lookups |
+| [cloudtrail-change-hunter](https://github.com/areeebs/cloudtrail-change-hunter) | Prioritize risky AWS management events from a CloudTrail export |
+| [windows-event-hunter](https://github.com/areeebs/windows-event-hunter) | Turn exported Windows event XML into reviewable hunt findings |
+| [soc-alert-correlator](https://github.com/areeebs/soc-alert-correlator) | Group related alerts into cases using shared entities |
+| [mail-header-forensics](https://github.com/areeebs/mail-header-forensics) | Triage email routing and authentication headers safely |
 
----
+Everything is built to be easy to try, with clear limits and safe use notes.
 
-*This profile is a work in progress. I’m learning in public and improving these projects one step at a time.*
+### Currently learning
+
+AI and LLM security · Agents and MCP · RAG security · Detection engineering at scale
+
+### Open source contributions
+
+Merged pull requests in [ossf/scorecard](https://github.com/ossf/scorecard) and [google/osv-scanner](https://github.com/google/osv-scanner).
+
+<p align="center"><a href="https://github.com/areeebs?tab=repositories">All repositories</a></p>
