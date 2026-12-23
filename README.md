@@ -28,7 +28,7 @@ Outside work I build small open source tools and I am focused on **AI, LLM, agen
 
 ### Live project
 
-**[Intel to Hunt](https://areeebs.github.io/intel-to-hunt/)** is an open threat intelligence platform I built. It pulls public feeds every three hours, scores and ages indicators, maps threat actors to ATT&CK, and gives starter hunts in Sentinel KQL and Google SecOps YARA-L. [Source code](https://github.com/areeebs/intel-to-hunt).
+**[KRYPTIK](https://areeebs.github.io/kryptik/)** is an open, live threat intelligence platform I built. It pulls news, vendor research and public feeds every three hours, and turns them into actor reports, vulnerability fix plans, scored indicators and ready hunts in KQL, YARA-L and Sigma. [Source code](https://github.com/areeebs/kryptik).
 
 ### Open source projects
 
