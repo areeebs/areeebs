@@ -28,7 +28,7 @@ Outside work I build small open source tools and I am focused on **AI, LLM, agen
 
 ### Live project
 
-**[KRYPTIK](https://areeebs.github.io/kryptik/)** is an open, live threat intelligence platform I built. It pulls news, vendor research and public feeds every three hours, and turns them into actor reports, vulnerability fix plans, scored indicators and ready hunts in KQL, YARA-L and Sigma. [Source code](https://github.com/areeebs/kryptik).
+**[KRYPTIK](https://areeebs.github.io/kryptik/)** is an open, live threat intelligence platform I built. It checks 57 news sources every 5 minutes and public feeds every hour, and turns them into actor reports, vulnerability fix plans and timelines, scored indicators, ready hunts in KQL, YARA-L and Sigma, and 35 free OSINT tools. It is free, has no server and no AI, and shows how every score is worked out. [Source code](https://github.com/areeebs/kryptik).
 
 ### Open source projects
 
@@ -55,8 +55,9 @@ Outside work I build small open source tools and I am focused on **AI, LLM, agen
 Everything is built to be easy to try, with clear limits and safe use notes.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=areeebs&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=areeebs&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="150">
+  <img src="https://img.shields.io/github/followers/areeebs?style=flat-square&label=followers" alt="Followers">
+  <img src="https://img.shields.io/github/stars/areeebs/kryptik?style=flat-square&label=KRYPTIK%20stars" alt="KRYPTIK stars">
+  <img src="https://img.shields.io/github/last-commit/areeebs/kryptik?style=flat-square&label=KRYPTIK%20updated" alt="KRYPTIK last updated">
 </p>
 
 ### Currently learning
