@@ -22,9 +22,9 @@ SOC investigations · Threat hunting · Detection engineering · AI and agent se
 
 ### About me
 
-Nearly three years in SOC operations and threat intelligence. I led four European client accounts as their named security advisor: I presented their weekly and monthly threat briefings, carried out investigations for them and was their first contact on anything security related. I work with Microsoft Sentinel, Google Chronicle, Defender XDR, CrowdStrike and IBM QRadar, and I was recognised as Practice Champion in Q3 2026.
+Nearly three years in SOC operations and threat intelligence. I led four European client accounts as their named security advisor and was recognised as Practice Champion in Q3 2026. I work with Microsoft Sentinel, Google Chronicle and Defender XDR.
 
-Outside work I build open source tools for AI, LLM, agent and MCP security, and I created and run KRYPTIK, a live threat intelligence platform.
+I focus on AI, LLM, agent and MCP security: prompt injection, poisoned tools and skills, what an agent should be allowed to do, and data leaking between users in RAG systems. I put it into practice in open source Python tools such as agent-fence, mcp-boundary-audit and injection-atlas, and I hold the Microsoft SC-500 Cloud and AI Security Engineer certification. I also created and run KRYPTIK, a live threat intelligence platform.
 
 ### Live project
 
