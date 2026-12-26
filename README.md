@@ -54,13 +54,6 @@ Outside work I build small open source tools and I am focused on **AI, LLM, agen
 
 Everything is built to be easy to try, with clear limits and safe use notes.
 
-<p align="center">
-  <img src="assets/languages.svg" alt="Most used languages across my public repositories" width="480">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/github/last-commit/areeebs/kryptik?style=flat-square&label=KRYPTIK%20updated" alt="KRYPTIK last updated">
-</p>
-
 ### Currently learning
 
 AI and LLM security · Agents and MCP · RAG security · Detection engineering at scale
