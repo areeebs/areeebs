@@ -22,9 +22,9 @@ SOC investigations · Threat hunting · Detection engineering · AI and agent se
 
 ### About me
 
-Nearly three years in security operations. I have monitored more than 12 enterprise clients, acted as named security advisor on 3+ key accounts, and been recognised as a Practice Champion. My day job is investigations, threat intelligence, hunting, detection engineering, and automation with playbooks.
+Nearly three years in SOC operations and threat intelligence. I led four European client accounts as their named security advisor: I presented their weekly and monthly threat briefings, carried out investigations for them and was their first contact on anything security related. I work with Microsoft Sentinel, Google Chronicle, Defender XDR, CrowdStrike and IBM QRadar, and I was recognised as Practice Champion in Q3 2026.
 
-Outside work I build small open source tools and I am focused on **AI, LLM, agent and MCP security**.
+Outside work I build open source tools for AI, LLM, agent and MCP security, and I created and run KRYPTIK, a live threat intelligence platform.
 
 ### Live project
 
